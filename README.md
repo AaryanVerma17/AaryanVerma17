@@ -1,177 +1,154 @@
-# 💫 About Me:
-**Hi, I'm Aaryan Verma 👋**
+# Aaryan Verma
 
-**AI Developer • Full-Stack Engineer • Builder**
+### Software Developer | AI & Full-Stack Engineer | NSUT
 
-I'm an Engineering undergraduate at NSUT who enjoys turning ambitious ideas into working products. My interests sit at the intersection of **Artificial Intelligence, Full-Stack Development, and Finance**, where I build systems that solve real problems rather than just demos that look good on paper.
+I'm a Mechanical Engineering undergraduate at **Netaji Subhas University of Technology (NSUT)** with a strong interest in software development, artificial intelligence, and building useful technology.
 
-Over the past year, I've built and shipped AI-powered applications, real-time data pipelines, intelligent monitoring systems, and full-stack web products using technologies such as **Python, JavaScript, React, Node.js, OpenAI APIs, LangChain, and Pathway AI**.
+I enjoy taking ideas from concept to deployment, whether that's developing full-stack applications, working with data, experimenting with computer vision, or integrating AI into practical products.
 
-### What I'm Building
+I primarily work with **Python, JavaScript, React, Node.js, SQL, and AI technologies**. I also enjoy exploring robotics, engineering, and the intersection of software with the physical world.
 
-🚀 AI-powered applications using LLMs, RAG pipelines, and intelligent agents
-
-🌐 Full-stack products with React, Node.js, Express, and MongoDB
-
-📊 Data-driven tools for finance, automation, and decision support
-
-⚡ Real-time systems that process, analyze, and act on live data streams
-
-### Highlights
-
-🏆 Semi-Finalist - ET GenAI Hackathon 2026
-
-🤖 Built and deployed 35+ AI, full-stack, and frontend projects
-
-💡 Passionate about taking products from idea → architecture → deployment
-
-🎯 Strong interest in AI Engineering, Backend Systems, Developer Platforms, and Applied Machine Learning
-
-### Currently Exploring
-
-* Agentic AI workflows and autonomous systems
-* Advanced TypeScript and scalable frontend architecture
-* Cloud-native application development
-* Machine Learning and recommendation systems
-* Financial technology and quantitative analysis
-
-### Let's Connect
-
-I'm always open to discussing:
-
-* AI and Generative AI
-* Full-Stack Development
-* Startup Ideas
-* Hackathons & Competitions
-* Open Source Collaboration
-
-> I may be a Mechanical Engineering student on paper, but most of my time is spent building software, experimenting with AI, and shipping products.
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aaryanverma__17) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aaryanverma2007) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/bookish__stroke) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Disstrackter) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aaryanverma933@gmail.com)
+- Currently building full-stack applications and AI-powered products.
+- Exploring software engineering, AI/ML, computer vision, and robotics.
+- National Semi-Finalist, ET GenAI Hackathon 2026.
+- Interested in open-source projects, hackathons, and collaborative development.
 
 ---
 
-## 🚀 Projects
-
-### 🤖 AI / Pathway Projects *(Hackathon Prototypes)*
-
-| Project | Description | Stack | Live |
-|---------|-------------|-------|------|
-| 🔍 Real-Time Fraud Detection | Live transaction risk scoring with AI-powered explanations — built for Hack for Green Bharat | Python, Streamlit, Pathway | [Demo](https://hack-for-green-submission.onrender.com) |
-| 💰 AI Money Mentor | Financial wellness scoring across 6 dimensions with actionable recommendations — built for ET Gen AI Hackathon | Python, Streamlit | [Demo](https://et-gen-ai-submission.onrender.com) |
-
----
-
-### 🧠 Computer Vision Projects
-
-| Project | Description | Stack | Live |
-|---------|-------------|-------|------|
-| 🐱 Cat's Cradle | Real-time neon hand tracking — glowing laser strings weave between fingertips using MediaPipe. Particle explosions on finger touch, CRT scanline overlay, zero dependencies | MediaPipe, HTML5 Canvas, Vanilla JS | [Demo](https://cat-s-cradle-dglf.onrender.com) |
-| 🌳 Hand Gesture Tree Visualizer | Reveal, rotate and grow a glowing 3D tree using hand gestures via webcam. Features bloom, glow and particle effects | Python, OpenCV, MediaPipe, NumPy | [Demo](https://hand-gesture-tree-visualizer.onrender.com) |
-
----
-
-### 🌐 HTML / CSS / JS Projects
-
-| Project | Description | Live |
-|---------|-------------|------|
-| 💜 Women's Day | Celebration landing page | [Render](https://women-s-day-l0yy.onrender.com) · [Netlify 1](https://letscelebratewomensday.netlify.app/) · [Netlify 2](https://happiestwomensday.netlify.app/) |
-| 💝 Valentine's Day | Interactive Valentine's wish page | [Demo](https://wishingvalentine.netlify.app/) |
-| 💝 Valentine's Alt | Alternative Valentine's experience | [Demo](https://valentine-8r64.onrender.com) |
-| 🎂 Birthday Wishes | Animated birthday greeting page | [Demo](https://happiestbirthdaywishes.netlify.app/) |
-
----
-
-### 🎨 23 Projects - HTML CSS JavaScript
-
-> A collection of 23 self-contained frontend projects built with vanilla HTML, CSS, and JavaScript. Each project is independently deployable and live on Netlify.
-
-| # | Project | Description | Live |
-|--:|---------|-------------|------|
-| 1 | Simple Calculator | Basic calculator UI with JS logic for arithmetic operations | [Open](https://simplecalculater1.netlify.app/) |
-| 2 | Counter | Counter with increment and decrement functionality | [Open](https://numbercounterproject.netlify.app/) |
-| 3 | Text Formatter | Text transformation and formatting tools | [Open](https://textformatterproject.netlify.app/) |
-| 4 | Email Validation | Validates email input with visual valid/invalid feedback | [Open](https://emailvalidationproject.netlify.app/) |
-| 5 | Digital Clock | Real-time digital clock UI | [Open](https://digitalclock5.netlify.app/) |
-| 6 | Browse File Upload | File upload and browse UI component | [Open](https://browsefileupload.netlify.app/) |
-| 7 | Mini Calendar | Calendar UI for date selection and navigation | [Open](https://minicalaneder.netlify.app/) |
-| 8 | Password Strength | Password strength indicator with visual background feedback | [Open](https://passwordsstrength.netlify.app/) |
-| 9 | Gradient Generator | Live CSS gradient generator tool | [Open](https://gradiantsgenerator.netlify.app/) |
-| 10 | Password Generator | Randomised secure password generator | [Open](https://passwordsgeneratorproject.netlify.app/) |
-| 11 | Box Shadow Generator | CSS box-shadow visual builder and preset generator | [Open](https://boxshadowgeneratorproject.netlify.app/) |
-| 12 | Decimal to Binary Converter | Converts decimal numbers to binary with step-by-step output | [Open](https://decimaltobinaryconvert.netlify.app/) |
-| 13 | Todo List | Full todo app with add, remove, and mark-complete functionality | [Open](https://todolistsproject13.netlify.app/) |
-| 14 | Emoji Catcher Game | Interactive emoji catching and clicking game | [Open](https://emojicatchergameproject.netlify.app/) |
-| 15 | Book List | Book management app — add, select, and manage a reading list | [Open](https://bookslistproject.netlify.app/) |
-| 16 | Typing Game | Timed typing challenge with accuracy scoring | [Open](https://typing-game-project.netlify.app/) |
-| 17 | Shape Clicker Game | Click/tap shapes game with score and timing | [Open](https://shapeclickergameproject.netlify.app/) |
-| 18 | Word Counter | Word count and text statistics tool | [Open](https://wordscounterproject.netlify.app/) |
-| 19 | Construction Landing Page | Professional construction-themed landing page | [Open](https://constructionlandingpage.netlify.app/) |
-| 20 | Foody Landing Page | Food and restaurant themed landing page | [Open](https://foodylandingpageproject.netlify.app/) |
-| 21 | Meal Finder | Meal search and lookup interface | [Open](https://mealfinderproject.netlify.app/) |
-| 22 | GitHub Profile Clone | GitHub profile UI clone built from scratch | [Open](https://githubprofilecloneproject.netlify.app/) |
-| 23 | Wikipedia Clone | Wikipedia-style search and article UI clone | [Open](https://wikipediacloneproject.netlify.app/) |
-
----
-
-### 👥 Group / Collaborative Projects
-
-| Project | Description | Stack | Live |
-|---------|-------------|-------|------|
-| 🎉 Moksha NSUT | Official website for Moksha'25 — NSUT's annual cultural fest | Web | [mokshansut.com](https://mokshansut.com/) |
-| ⚡ IEEE NSUT | Official website for IEEE NSUT student branch | Web | [ieeensut.com](https://ieeensut.com/) |
-| 🚀 Prajvalan | Website for Prajvalan — an early-stage startup | Web | [prajvalan.netlify.app](https://prajvalan.netlify.app/) |
-| 🍽️ Restaurant App | Full-stack restaurant web app built during InternPro MERN internship | MongoDB, Express, React, Node.js | [Demo](https://restaurant-app-163i.onrender.com/) |
-
----
-
-## 💻 Tech Stack:
+## Tech Stack
 
 **Languages**
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-**Frameworks, Platforms & Libraries**
+**Frontend and Backend**
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![LangChain](https://img.shields.io/badge/langchain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-**Databases**
+**AI, Data and Computer Vision**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
 
-**Hosting / SaaS**
+**Databases, Tools and Deployment**
 
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 
-**Design**
+---
 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+## Featured Projects
 
-**CI/CD & VCS**
+A selection of projects I've worked on across software development, data analytics, AI, and computer vision.
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**Testing & Other**
-
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+| Project | Description | Technologies | Live Demo |
+|---|---|---|---|
+| **Ride-Sharing Analytics** | Platform for exploring ride-sharing data through SQL queries and interactive visualizations. | SQL, Analytics | [Live](https://ride-sharing-analytics-bvph.onrender.com) |
+| **Cat's Cradle** | Real-time hand tracking experience with interactive particle effects and canvas rendering. | JavaScript, MediaPipe, Canvas | [Live](https://cat-s-cradle-dglf.onrender.com) |
+| **PlantMind AI** | Document-based knowledge platform using retrieval-augmented generation for technical information. | Python, LangChain, Pinecone | [Live](https://plantmind-ai.onrender.com) |
+| **Restaurant Platform** | Full-stack restaurant application with authentication, protected routes, and backend APIs. | MERN, JWT | [Live](https://restaurant-app-163i.onrender.com) |
+| **Real-Time Fraud Detection** | Transaction monitoring system with risk scoring, anomaly detection, and AI-generated explanations. | Python, Pathway, Streamlit | [Live](https://hack-for-green-submission.onrender.com) |
+| **AI Money Mentor** | Financial wellness application with a six-dimension financial health score and personalised insights. | Python, OpenAI, Streamlit | [Live](https://et-gen-ai-submission.onrender.com) |
 
 ---
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=AaryanVerma17&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=AaryanVerma17&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AaryanVerma17&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## More Projects
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AaryanVerma17&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+### Computer Vision and Interactive Applications
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Project | Description | Live Demo |
+|---|---|---|
+| Hand Gesture Tree Visualizer | Interactive 3D tree experience controlled through webcam hand gestures. | [Live](https://hand-gesture-tree-visualizer.onrender.com) |
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=AaryanVerma17&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### Frontend Projects: 23 Projects Series
+
+A collection of 23 independently deployed frontend projects built with vanilla HTML, CSS, and JavaScript.
+
+| # | Project | Description | Live Demo |
+|---:|---|---|---|
+| 1 | Simple Calculator | Arithmetic operations | [Open](https://simplecalculater1.netlify.app/) |
+| 2 | Counter | Increment and decrement functionality | [Open](https://numbercounterproject.netlify.app/) |
+| 3 | Text Formatter | Text transformation and formatting | [Open](https://textformatterproject.netlify.app/) |
+| 4 | Email Validation | Email validation with visual feedback | [Open](https://emailvalidationproject.netlify.app/) |
+| 5 | Digital Clock | Real-time digital clock | [Open](https://digitalclock5.netlify.app/) |
+| 6 | Browse File Upload | File upload interface | [Open](https://browsefileupload.netlify.app/) |
+| 7 | Mini Calendar | Calendar interface | [Open](https://minicalaneder.netlify.app/) |
+| 8 | Password Strength | Password strength indicator | [Open](https://passwordsstrength.netlify.app/) |
+| 9 | Gradient Generator | CSS gradient generator | [Open](https://gradiantsgenerator.netlify.app/) |
+| 10 | Password Generator | Random password generator | [Open](https://passwordsgeneratorproject.netlify.app/) |
+| 11 | Box Shadow Generator | CSS box-shadow generator | [Open](https://boxshadowgeneratorproject.netlify.app/) |
+| 12 | Decimal to Binary Converter | Decimal to binary conversion | [Open](https://decimaltobinaryconvert.netlify.app/) |
+| 13 | Todo List | Add, remove, and manage tasks | [Open](https://todolistsproject13.netlify.app/) |
+| 14 | Emoji Catcher Game | Interactive catching game | [Open](https://emojicatchergameproject.netlify.app/) |
+| 15 | Book List | Reading list management | [Open](https://bookslistproject.netlify.app/) |
+| 16 | Typing Game | Timed typing challenge | [Open](https://typing-game-project.netlify.app/) |
+| 17 | Shape Clicker Game | Interactive shape clicking game | [Open](https://shapeclickergameproject.netlify.app/) |
+| 18 | Word Counter | Word count and text statistics | [Open](https://wordscounterproject.netlify.app/) |
+| 19 | Construction Landing Page | Construction-themed landing page | [Open](https://constructionlandingpage.netlify.app/) |
+| 20 | Foody Landing Page | Food and restaurant landing page | [Open](https://foodylandingpageproject.netlify.app/) |
+| 21 | Meal Finder | Meal search interface | [Open](https://mealfinderproject.netlify.app/) |
+| 22 | GitHub Profile Clone | GitHub profile interface clone | [Open](https://githubprofilecloneproject.netlify.app/) |
+| 23 | Wikipedia Clone | Wikipedia-style search interface | [Open](https://wikipediacloneproject.netlify.app/) |
+
+### Collaborative and Institutional Projects
+
+| Project | Description | Website |
+|---|---|---|
+| Moksha NSUT | Website for NSUT's annual cultural festival. | [mokshansut.com](https://mokshansut.com/) |
+| IEEE NSUT | Website for the IEEE NSUT student branch. | [ieeensut.com](https://ieeensut.com/) |
+| Prajvalan | Website for an early-stage startup. | [prajvalan.netlify.app](https://prajvalan.netlify.app/) |
 
 ---
-[![](https://komarev.com/ghpvc/?username=AaryanVerma17&icon=0&color=0)](https://visitcount.itsvg.in)
+
+## Achievements
+
+- **National Semi-Finalist:** ET GenAI Hackathon 2026.
+- **Top 50 Teams:** AI Arena 3.0.
+- **Top 30 Teams:** CRSU Hackathon.
+- **ORBIT Drone Fellowship:** Vayumandal Innovations.
+- **SEBI Investor Awareness Test:** 50/50.
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=AaryanVerma17&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AaryanVerma17&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=AaryanVerma17&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/aaryanverma2007)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/AaryanVerma17)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aaryanverma933@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aaryanverma__17)
+
+---
+
+*Always building, always learning, and always looking for the next interesting problem to solve.*
